@@ -1,0 +1,5 @@
+{
+  "name": "AniGen: AI Story to Anime",
+  "description": "Generate anime short stories and videos from text prompts with character consistency and style control.",
+  "requestFramePermissions": []
+}
